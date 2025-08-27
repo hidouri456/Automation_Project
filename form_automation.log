@@ -1,0 +1,53 @@
+
+2025-07-30 16:12:28,454 - INFO - Processing entry 1 (Dhouha Hidouri), Attempt 1/4
+2025-07-30 16:12:28,454 - INFO - Attempting to fill page 1 for Dhouha Hidouri
+2025-07-30 16:12:30,587 - INFO - \u2705 Submission successful for Dhouha Hidouri
+2025-07-30 16:12:30,587 - INFO - Successfully processed Dhouha Hidouri on attempt 1.
+2025-07-30 16:12:30,592 - INFO - Retrying in 5 seconds...
+2025-07-30 16:12:36,115 - INFO - Processing entry 2 (John Doe), Attempt 1/4
+2025-07-30 16:12:36,115 - INFO - Attempting to fill page 1 for John Doe
+2025-07-30 16:12:38,581 - INFO - \u2705 Submission successful for John Doe
+2025-07-30 16:12:38,581 - INFO - Successfully processed John Doe on attempt 1.
+2025-07-30 16:12:38,587 - INFO - Retrying in 5 seconds...
+2025-07-30 16:12:44,350 - INFO - Processing entry 3 (Alice Smith), Attempt 1/4
+2025-07-30 16:12:44,350 - INFO - Attempting to fill page 1 for Alice Smith
+2025-07-30 16:12:46,200 - INFO - \u2705 Submission successful for Alice Smith
+2025-07-30 16:12:46,201 - INFO - Successfully processed Alice Smith on attempt 1.
+2025-07-30 16:12:46,205 - INFO - Retrying in 5 seconds...
+2025-07-30 16:12:52,242 - INFO - Processing entry 4 (Bob Brown), Attempt 1/4
+2025-07-30 16:12:52,243 - INFO - Attempting to fill page 1 for Bob Brown
+2025-07-30 16:12:53,288 - INFO - \u2705 Submission successful for Bob Brown
+2025-07-30 16:12:53,288 - INFO - Successfully processed Bob Brown on attempt 1.
+2025-07-30 16:12:53,292 - INFO - Retrying in 5 seconds...
+2025-07-30 16:12:58,793 - INFO - Processing entry 5 (Sara Williams), Attempt 1/4
+2025-07-30 16:12:58,793 - INFO - Attempting to fill page 1 for Sara Williams
+2025-07-30 16:12:59,915 - INFO - \u2705 Submission successful for Sara Williams
+2025-07-30 16:12:59,915 - INFO - Successfully processed Sara Williams on attempt 1.
+2025-07-30 16:12:59,919 - INFO - Retrying in 5 seconds...
+2025-07-30 16:13:05,347 - INFO - Processing entry 6 (David Jones), Attempt 1/4
+2025-07-30 16:13:05,347 - INFO - Attempting to fill page 1 for David Jones
+2025-07-30 16:13:06,526 - INFO - \u2705 Submission successful for David Jones
+2025-07-30 16:13:06,527 - INFO - Successfully processed David Jones on attempt 1.
+2025-07-30 16:13:06,531 - INFO - Retrying in 5 seconds...
+2025-07-30 16:13:11,952 - INFO - Processing entry 7 (Maria Garcia), Attempt 1/4
+2025-07-30 16:13:11,952 - INFO - Attempting to fill page 1 for Maria Garcia
+2025-07-30 16:13:13,067 - INFO - \u2705 Submission successful for Maria Garcia
+2025-07-30 16:13:13,067 - INFO - Successfully processed Maria Garcia on attempt 1.
+2025-07-30 16:13:13,074 - INFO - Retrying in 5 seconds...
+2025-07-30 16:13:18,550 - INFO - Processing entry 8 (Carlos Martinez), Attempt 1/4
+2025-07-30 16:13:18,550 - INFO - Attempting to fill page 1 for Carlos Martinez
+2025-07-30 16:13:19,463 - INFO - \u2705 Submission successful for Carlos Martinez
+2025-07-30 16:13:19,463 - INFO - Successfully processed Carlos Martinez on attempt 1.
+2025-07-30 16:13:19,467 - INFO - Retrying in 5 seconds...
+2025-07-30 16:13:24,883 - INFO - Processing entry 9 (Laura Rodriguez), Attempt 1/4
+2025-07-30 16:13:24,883 - INFO - Attempting to fill page 1 for Laura Rodriguez
+2025-07-30 16:13:25,821 - INFO - \u2705 Submission successful for Laura Rodriguez
+2025-07-30 16:13:25,821 - INFO - Successfully processed Laura Rodriguez on attempt 1.
+2025-07-30 16:13:25,827 - INFO - Retrying in 5 seconds...
+2025-07-30 16:13:31,250 - INFO - Processing entry 10 (Pedro Hernandez), Attempt 1/4
+2025-07-30 16:13:31,250 - INFO - Attempting to fill page 1 for Pedro Hernandez
+2025-07-30 16:13:32,185 - INFO - \u2705 Submission successful for Pedro Hernandez
+2025-07-30 16:13:32,185 - INFO - Successfully processed Pedro Hernandez on attempt 1.
+2025-07-30 16:13:32,188 - INFO - Retrying in 5 seconds...
+2025-07-30 16:13:37,189 - INFO - Automation process completed.
+2025-07-30 16:13:39,374 - INFO - WebDriver closed.
